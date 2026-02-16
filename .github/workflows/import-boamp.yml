@@ -1,9 +1,9 @@
-name: Import BOAMP to Supabase
+name: Import BOAMP to Supabase (daily)
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "*/30 * * * *"  # toutes les 30 minutes
+    - cron: "0 3 * * *" # tous les jours à 03:00 UTC (≈ 04:00 à Paris en hiver)
 
 jobs:
   run-import:
